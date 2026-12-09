@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OpenUI for tucana: CLO LA.QSSI.16.0 plus the OpenUI projects (openui.xml). -->
+<manifest>
+  <include name="LA.QSSI.16.0.r1-18700-qssi.0.xml" />
+  <include name="openui.xml" />
+</manifest>

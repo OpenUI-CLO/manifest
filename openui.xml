@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  OpenUI for Xiaomi Mi Note 10 / 10 Pro (tucana, sm6150): the projects that OpenUI forks or adds on top of
+  CLO LA.QSSI.16.0 (LA.QSSI.16.0.r1-18700-qssi.0.xml, included by default.xml).
+  - Forks of LA.UM.9.1 (CLO, sm6150) adapted to Android 16, and the device, kernel and HAL work of OpenUI.
+  - vendor/xiaomi/tucana holds the proprietary MIUI blobs: a PRIVATE repository, in the "blobs" group, left out
+    of a plain sync. Without access to it, extract the blobs from a MIUI build with
+    device/xiaomi/tucana/extract-files.py (see README.md).
+-->
+<manifest>
+  <remote name="openui" fetch="https://github.com/OpenUI-CLO" />
+
+  <!-- CLO projects that OpenUI replaces with its own forks (same path) or drops. -->
+  <remove-project name="platform/packages/apps/Gallery2" />  <!-- needs the closed vendor.qti.hardware.c2pa-V1-java -->
+  <remove-project name="platform/vendor/qcom-opensource/display-commonsys-intf" />
+  <remove-project name="platform/vendor/qcom-opensource/display-commonsys" />
+  <remove-project name="device/qcom/qssi" />
+  <remove-project name="platform/packages/modules/Connectivity" />
+  <remove-project name="platform/packages/apps/Settings" />
+
+  <project path="hardware/qcom/display" name="android_hardware_qcom_display" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="hardware/qcom/gps" name="android_hardware_qcom_gps" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="hardware/qcom/media" name="android_hardware_qcom_media" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="hardware/qcom/wlan" name="android_hardware_qcom_wlan" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="android_vendor_qcom_opensource_audio-hal_primary-hal" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/audio-hal/st-hal" name="android_vendor_qcom_opensource_audio-hal_st-hal" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/thermal-hal" name="android_vendor_qcom_opensource_thermal-hal" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/vibrator" name="android_vendor_qcom_opensource_vibrator" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/usb" name="android_vendor_qcom_opensource_usb" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/power" name="android_vendor_qcom_opensource_power" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/healthd-ext" name="android_vendor_qcom_opensource_healthd-ext" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/data-ipa-cfg-mgr" name="android_vendor_qcom_opensource_data-ipa-cfg-mgr" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/dataservices" name="android_vendor_qcom_opensource_dataservices" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/location" name="android_vendor_qcom_opensource_location" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/nxp/opensource/halimpl" name="android_vendor_nxp_opensource_halimpl" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/nxp/opensource/hidlimpl" name="android_vendor_nxp_opensource_hidlimpl" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="device/qcom/common" name="android_device_qcom_common" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="device/qcom/sepolicy_vndr" name="android_device_qcom_sepolicy_vndr" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="device/qcom/vendor-common" name="android_device_qcom_vendor-common" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="device/qcom/sm6150" name="android_device_qcom_sm6150" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="device/qcom/wlan" name="android_device_qcom_wlan" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="kernel/xiaomi/tucana" name="android_kernel_xiaomi_tucana" remote="openui" revision="refs/heads/openui/main" />
+  <project path="device/xiaomi/tucana" name="android_device_xiaomi_tucana" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="device/xiaomi/tucana-kernel" name="android_device_xiaomi_tucana-kernel" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/xiaomi/tucana" name="android_vendor_xiaomi_tucana" remote="openui" revision="refs/heads/openui/a16" groups="notdefault,blobs" />
+  <project path="hardware/openui" name="android_hardware_openui" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/commonsys-intf/display" name="android_vendor_qcom_opensource_commonsys-intf_display" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="vendor/qcom/opensource/commonsys/display" name="android_vendor_qcom_opensource_commonsys_display" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="device/qcom/qssi" name="android_device_qcom_qssi" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="packages/modules/Connectivity" name="android_packages_modules_Connectivity" remote="openui" revision="refs/heads/openui/a16" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="openui" revision="refs/heads/openui/a16" />
+</manifest>
